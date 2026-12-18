@@ -1,0 +1,1 @@
+export function calculate(distance,area,efficiency,hours){if(![distance,area,efficiency,hours].every(Number.isFinite)||distance<=0||area<0||efficiency<0||efficiency>100||hours<0)throw new RangeError('Invalid input');const flux=1361/distance**2;return {flux,power:flux*area*efficiency/100,energy:flux*area*efficiency/100*hours/1000};}
